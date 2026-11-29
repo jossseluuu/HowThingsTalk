@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-11-29 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo consigue el móvil hablar por primera vez con una antena que todavía no lo conoce?» ([`docs/ES/02_RedesMoviles/04-ComoHablaElMovilPorPrimeraVezConUnaAntena.md`](docs/ES/02_RedesMoviles/04-ComoHablaElMovilPorPrimeraVezConUnaAntena.md)) · Article "How does a phone manage to talk for the first time to a cell tower that doesn't know it yet?" ([`docs/EN/02_CellularNetworks/04-HowAPhoneFirstTalksToACellTower.md`](docs/EN/02_CellularNetworks/04-HowAPhoneFirstTalksToACellTower.md)).
+
 ## 2026-11-28 · Revisión automática · Automated review
 
 ### Añadido · Added
