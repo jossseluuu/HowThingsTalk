@@ -121,13 +121,13 @@ Las carpetas y los archivos usan PascalCase, sin espacios, tildes ni eñes, y ca
 | 04 · Transferencia de Datos | 3 |
 | 05 · Geolocalización | 4 |
 | 06 · Almacenamiento | 2 |
-| 07 · Audio y Periféricos | 3 |
+| 07 · Audio y Periféricos | 4 |
 | 08 · Energía y Baterías | 1 |
 | 09 · IoT y Smart Home | 1 |
 | 10 · Seguridad y Criptografía | 3 |
 | 11 · Privacidad y Huella | 4 |
 | 99 · Referencia | 0 |
-| **Total** | **29** |
+| **Total** | **30** |
 
 ## ¿Cómo se escribe aquí?
 
@@ -282,13 +282,13 @@ Folders and files use PascalCase, with no spaces or accented characters, and eve
 | 04 · Data Transfer | 3 |
 | 05 · Positioning | 4 |
 | 06 · Storage | 2 |
-| 07 · Audio and Peripherals | 3 |
+| 07 · Audio and Peripherals | 4 |
 | 08 · Power and Batteries | 1 |
 | 09 · IoT and Smart Home | 1 |
 | 10 · Security and Cryptography | 3 |
 | 11 · Privacy and Footprint | 4 |
 | 99 · Reference | 0 |
-| **Total** | **29** |
+| **Total** | **30** |
 
 ### How we write
 

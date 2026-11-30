@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-11-30 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo sabe la pantalla táctil del móvil en qué punto la estás tocando?» ([`docs/ES/07_AudioYPerifericos/04-ComoSabeLaPantallaDondeLaTocas.md`](docs/ES/07_AudioYPerifericos/04-ComoSabeLaPantallaDondeLaTocas.md)) · Article "How does a phone's touchscreen know exactly where you are touching it?" ([`docs/EN/07_AudioAndPeripherals/04-HowATouchscreenKnowsWhereYouTouch.md`](docs/EN/07_AudioAndPeripherals/04-HowATouchscreenKnowsWhereYouTouch.md)).
+
 ## 2026-11-29 · Revisión automática · Automated review
 
 ### Añadido · Added
