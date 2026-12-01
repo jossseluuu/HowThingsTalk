@@ -38,7 +38,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | Sección / Section | En revisión / In review | Publicados / Published | Estado / Status |
 |---|---|---|---|
 | 00 · Fundamentos / Foundations | 0 | 3 | Publicada / Published |
-| 01 · Redes WiFi / WiFi Networks | 0 | 1 | Publicada / Published |
+| 01 · Redes WiFi / WiFi Networks | 0 | 2 | Publicada / Published |
 | 02 · Redes Móviles / Cellular Networks | 0 | 4 | Publicada / Published |
 | 03 · Corto Alcance / Short-Range Radio | 0 | 0 | Sin artículos / No articles |
 | 04 · Transferencia de Datos / Data Transfer | 0 | 3 | Publicada / Published |
@@ -70,8 +70,10 @@ The library follows a progression from fundamentals to security and privacy impl
 
 - [ES · `01_RedesWiFi`](ES/01_RedesWiFi/)
   - 01 · [¿Cómo se turnan los aparatos de una red WiFi para no transmitir a la vez?](ES/01_RedesWiFi/01-ComoSeTurnanLosAparatosDeUnaRedWiFi.md)
+  - 02 · [¿Cómo sigue conectado al WiFi el móvil con la pantalla apagada sin gastar la batería?](ES/01_RedesWiFi/02-ComoDuermeElMovilSinSoltarElWiFi.md)
 - [EN · `01_WiFiNetworks`](EN/01_WiFiNetworks/)
   - 01 · [How do devices on a WiFi network take turns so they don't transmit at once?](EN/01_WiFiNetworks/01-HowWiFiDevicesTakeTurnsToTransmit.md)
+  - 02 · [How does a phone stay connected to WiFi with the screen off without draining the battery?](EN/01_WiFiNetworks/02-HowPhonesSleepWithoutDroppingWiFi.md)
 
 ### 02 · Redes Móviles / Cellular Networks
 

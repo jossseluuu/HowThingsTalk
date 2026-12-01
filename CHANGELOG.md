@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-01 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo sigue conectado al WiFi el móvil con la pantalla apagada sin gastar la batería?» ([`docs/ES/01_RedesWiFi/02-ComoDuermeElMovilSinSoltarElWiFi.md`](docs/ES/01_RedesWiFi/02-ComoDuermeElMovilSinSoltarElWiFi.md)) · Article "How does a phone stay connected to WiFi with the screen off without draining the battery?" ([`docs/EN/01_WiFiNetworks/02-HowPhonesSleepWithoutDroppingWiFi.md`](docs/EN/01_WiFiNetworks/02-HowPhonesSleepWithoutDroppingWiFi.md)).
+
 ## 2026-11-30 · Revisión automática · Automated review
 
 ### Añadido · Added
