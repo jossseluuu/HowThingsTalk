@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 31 artículos · *31 articles*
+**Publicados · Published:** 32 artículos · *32 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -33,10 +33,10 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 07 · Audio y Periféricos · Audio and Peripherals | `07_AudioYPerifericos` · `07_AudioAndPeripherals` | 0 | 4 |
 | 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 1 |
 | 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 1 |
-| 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 3 |
+| 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **31** |
+| **Total** | | **0** | **32** |
 
 ### 🔨 En curso · In progress
 
@@ -81,6 +81,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-11-29 | [¿Cómo consigue el móvil hablar por primera vez con una antena que todavía no lo conoce?](ES/02_RedesMoviles/04-ComoHablaElMovilPorPrimeraVezConUnaAntena.md) · [How does a phone manage to talk for the first time to a cell tower that doesn't know it yet?](EN/02_CellularNetworks/04-HowAPhoneFirstTalksToACellTower.md) | 02 · Redes Móviles · Cellular Networks |
 | 2026-11-30 | [¿Cómo sabe la pantalla táctil del móvil en qué punto la estás tocando?](ES/07_AudioYPerifericos/04-ComoSabeLaPantallaDondeLaTocas.md) · [How does a phone's touchscreen know exactly where you are touching it?](EN/07_AudioAndPeripherals/04-HowATouchscreenKnowsWhereYouTouch.md) | 07 · Audio y Periféricos · Audio and Peripherals |
 | 2026-12-01 | [¿Cómo sigue conectado al WiFi el móvil con la pantalla apagada sin gastar la batería?](ES/01_RedesWiFi/02-ComoDuermeElMovilSinSoltarElWiFi.md) · [How does a phone stay connected to WiFi with the screen off without draining the battery?](EN/01_WiFiNetworks/02-HowPhonesSleepWithoutDroppingWiFi.md) | 01 · Redes WiFi · WiFi Networks |
+| 2026-12-02 | [¿Cómo inicia sesión una passkey sin que la web guarde ningún secreto?](ES/10_SeguridadYCriptografia/04-ComoIniciaSesionUnaPasskeySinContrasena.md) · [How does a passkey sign you in without the website storing any secret?](EN/10_SecurityAndCryptography/04-HowPasskeysSignYouInWithoutAPassword.md) | 10 · Seguridad y Criptografía · Security and Cryptography |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 

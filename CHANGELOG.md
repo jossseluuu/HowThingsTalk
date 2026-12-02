@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-02 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo inicia sesión una passkey sin que la web guarde ningún secreto?» ([`docs/ES/10_SeguridadYCriptografia/04-ComoIniciaSesionUnaPasskeySinContrasena.md`](docs/ES/10_SeguridadYCriptografia/04-ComoIniciaSesionUnaPasskeySinContrasena.md)) · Article "How does a passkey sign you in without the website storing any secret?" ([`docs/EN/10_SecurityAndCryptography/04-HowPasskeysSignYouInWithoutAPassword.md`](docs/EN/10_SecurityAndCryptography/04-HowPasskeysSignYouInWithoutAPassword.md)).
+
 ## 2026-12-01 · Revisión automática · Automated review
 
 ### Añadido · Added
