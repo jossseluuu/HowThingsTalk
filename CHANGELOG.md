@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-03 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo corrige un receptor los bits que llegan mal sin pedir que se los repitan?» ([`docs/ES/00_Fundamentos/04-ComoCorrigeElReceptorLosBitsQueLleganMal.md`](docs/ES/00_Fundamentos/04-ComoCorrigeElReceptorLosBitsQueLleganMal.md)) · Article "How does a receiver fix bits that arrive wrong without asking for them again?" ([`docs/EN/00_Foundations/04-HowReceiversFixCorruptedBits.md`](docs/EN/00_Foundations/04-HowReceiversFixCorruptedBits.md)).
+
 ## 2026-12-02 · Revisión automática · Automated review
 
 ### Añadido · Added
