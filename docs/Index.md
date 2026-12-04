@@ -40,7 +40,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 00 · Fundamentos / Foundations | 0 | 4 | Publicada / Published |
 | 01 · Redes WiFi / WiFi Networks | 0 | 2 | Publicada / Published |
 | 02 · Redes Móviles / Cellular Networks | 0 | 4 | Publicada / Published |
-| 03 · Corto Alcance / Short-Range Radio | 0 | 0 | Sin artículos / No articles |
+| 03 · Corto Alcance / Short-Range Radio | 0 | 1 | Publicada / Published |
 | 04 · Transferencia de Datos / Data Transfer | 0 | 3 | Publicada / Published |
 | 05 · Geolocalización / Positioning | 0 | 4 | Publicada / Published |
 | 06 · Almacenamiento / Storage | 0 | 2 | Publicada / Published |
@@ -92,8 +92,10 @@ The library follows a progression from fundamentals to security and privacy impl
 
 ### 03 · Corto Alcance / Short-Range Radio
 
-- [ES · `03_CortoAlcance`](ES/03_CortoAlcance/) — _(sin artículos todavía)_
-- [EN · `03_ShortRangeRadio`](EN/03_ShortRangeRadio/) — _(no articles yet)_
+- [ES · `03_CortoAlcance`](ES/03_CortoAlcance/)
+  - 01 · [¿Cómo comparte Bluetooth la banda de 2,4 GHz con el WiFi sin que se pisen?](ES/03_CortoAlcance/01-ComoConviveBluetoothConElWiFi.md)
+- [EN · `03_ShortRangeRadio`](EN/03_ShortRangeRadio/)
+  - 01 · [How does Bluetooth share the 2.4 GHz band with WiFi without clashing?](EN/03_ShortRangeRadio/01-HowBluetoothSharesTheBandWithWiFi.md)
 
 ### 04 · Transferencia de Datos / Data Transfer
 

@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-04 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo comparte Bluetooth la banda de 2,4 GHz con el WiFi sin que se pisen?» ([`docs/ES/03_CortoAlcance/01-ComoConviveBluetoothConElWiFi.md`](docs/ES/03_CortoAlcance/01-ComoConviveBluetoothConElWiFi.md)) · Article "How does Bluetooth share the 2.4 GHz band with WiFi without clashing?" ([`docs/EN/03_ShortRangeRadio/01-HowBluetoothSharesTheBandWithWiFi.md`](docs/EN/03_ShortRangeRadio/01-HowBluetoothSharesTheBandWithWiFi.md)).
+
 ## 2026-12-03 · Revisión automática · Automated review
 
 ### Añadido · Added
