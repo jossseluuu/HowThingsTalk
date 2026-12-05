@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-05 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Por qué el WiFi y el 5G reparten su señal en muchas subportadoras estrechas?» ([`docs/ES/00_Fundamentos/05-PorQueWiFiY5GRepartenLaSenalEnSubportadoras.md`](docs/ES/00_Fundamentos/05-PorQueWiFiY5GRepartenLaSenalEnSubportadoras.md)) · Article "Why do WiFi and 5G split their signal into many narrow subcarriers?" ([`docs/EN/00_Foundations/05-WhyWiFiAnd5GSplitTheirSignalIntoSubcarriers.md`](docs/EN/00_Foundations/05-WhyWiFiAnd5GSplitTheirSignalIntoSubcarriers.md)).
+
 ## 2026-12-04 · Revisión automática · Automated review
 
 ### Añadido · Added

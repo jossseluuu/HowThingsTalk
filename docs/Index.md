@@ -37,7 +37,7 @@ The library follows a progression from fundamentals to security and privacy impl
 
 | Sección / Section | En revisión / In review | Publicados / Published | Estado / Status |
 |---|---|---|---|
-| 00 · Fundamentos / Foundations | 0 | 4 | Publicada / Published |
+| 00 · Fundamentos / Foundations | 0 | 5 | Publicada / Published |
 | 01 · Redes WiFi / WiFi Networks | 0 | 2 | Publicada / Published |
 | 02 · Redes Móviles / Cellular Networks | 0 | 4 | Publicada / Published |
 | 03 · Corto Alcance / Short-Range Radio | 0 | 1 | Publicada / Published |
@@ -62,11 +62,13 @@ The library follows a progression from fundamentals to security and privacy impl
   - 02 · [¿Qué decide cuántos bits por segundo caben en una señal de radio?](ES/00_Fundamentos/02-QueDecideLaVelocidadDeUnEnlaceDeRadio.md)
   - 03 · [¿Por qué la señal cambia tanto al mover el móvil unos centímetros?](ES/00_Fundamentos/03-PorQueLaCoberturaCambiaEnPocosCentimetros.md)
   - 04 · [¿Cómo corrige un receptor los bits que llegan mal sin pedir que se los repitan?](ES/00_Fundamentos/04-ComoCorrigeElReceptorLosBitsQueLleganMal.md)
+  - 05 · [¿Por qué el WiFi y el 5G reparten su señal en muchas subportadoras estrechas?](ES/00_Fundamentos/05-PorQueWiFiY5GRepartenLaSenalEnSubportadoras.md)
 - [EN · `00_Foundations`](EN/00_Foundations/)
   - 01 · [Why does a higher-frequency radio signal reach a shorter distance?](EN/00_Foundations/01-WhyHigherFrequenciesReachLess.md)
   - 02 · [What decides how many bits per second a radio signal can carry?](EN/00_Foundations/02-WhatSetsTheSpeedOfARadioLink.md)
   - 03 · [Why does signal strength change so much when you move a phone a few centimetres?](EN/00_Foundations/03-WhySignalChangesOverAFewCentimetres.md)
   - 04 · [How does a receiver fix bits that arrive wrong without asking for them again?](EN/00_Foundations/04-HowReceiversFixCorruptedBits.md)
+  - 05 · [Why do WiFi and 5G split their signal into many narrow subcarriers?](EN/00_Foundations/05-WhyWiFiAnd5GSplitTheirSignalIntoSubcarriers.md)
 
 ### 01 · Redes WiFi / WiFi Networks
 
