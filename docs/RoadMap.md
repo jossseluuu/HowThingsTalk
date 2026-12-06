@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 35 artículos · *35 articles*
+**Publicados · Published:** 36 artículos · *36 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -25,7 +25,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 |---|---|---|---|
 | 00 · Fundamentos · Foundations | `00_Fundamentos` · `00_Foundations` | 0 | 5 |
 | 01 · Redes WiFi · WiFi Networks | `01_RedesWiFi` · `01_WiFiNetworks` | 0 | 2 |
-| 02 · Redes Móviles · Cellular Networks | `02_RedesMoviles` · `02_CellularNetworks` | 0 | 4 |
+| 02 · Redes Móviles · Cellular Networks | `02_RedesMoviles` · `02_CellularNetworks` | 0 | 5 |
 | 03 · Corto Alcance · Short-Range Radio | `03_CortoAlcance` · `03_ShortRangeRadio` | 0 | 1 |
 | 04 · Transferencia de Datos · Data Transfer | `04_TransferenciaDeDatos` · `04_DataTransfer` | 0 | 3 |
 | 05 · Geolocalización · Positioning | `05_Geolocalizacion` · `05_Positioning` | 0 | 4 |
@@ -36,7 +36,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **35** |
+| **Total** | | **0** | **36** |
 
 ### 🔨 En curso · In progress
 
@@ -85,6 +85,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-03 | [¿Cómo corrige un receptor los bits que llegan mal sin pedir que se los repitan?](ES/00_Fundamentos/04-ComoCorrigeElReceptorLosBitsQueLleganMal.md) · [How does a receiver fix bits that arrive wrong without asking for them again?](EN/00_Foundations/04-HowReceiversFixCorruptedBits.md) | 00 · Fundamentos · Foundations |
 | 2026-12-04 | [¿Cómo comparte Bluetooth la banda de 2,4 GHz con el WiFi sin que se pisen?](ES/03_CortoAlcance/01-ComoConviveBluetoothConElWiFi.md) · [How does Bluetooth share the 2.4 GHz band with WiFi without clashing?](EN/03_ShortRangeRadio/01-HowBluetoothSharesTheBandWithWiFi.md) | 03 · Corto Alcance · Short-Range Radio |
 | 2026-12-05 | [¿Por qué el WiFi y el 5G reparten su señal en muchas subportadoras estrechas?](ES/00_Fundamentos/05-PorQueWiFiY5GRepartenLaSenalEnSubportadoras.md) · [Why do WiFi and 5G split their signal into many narrow subcarriers?](EN/00_Foundations/05-WhyWiFiAnd5GSplitTheirSignalIntoSubcarriers.md) | 00 · Fundamentos · Foundations |
+| 2026-12-06 | [¿Cómo viaja tu voz en una llamada por 4G o 5G si esas redes solo transportan datos?](ES/02_RedesMoviles/05-ComoViajaTuVozEnUnaLlamadaPor4GY5G.md) · [How does your voice travel in a 4G or 5G call if those networks only carry data?](EN/02_CellularNetworks/05-HowYourVoiceTravelsInA4GAnd5GCall.md) | 02 · Redes Móviles · Cellular Networks |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 

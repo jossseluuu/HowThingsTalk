@@ -39,7 +39,7 @@ The library follows a progression from fundamentals to security and privacy impl
 |---|---|---|---|
 | 00 · Fundamentos / Foundations | 0 | 5 | Publicada / Published |
 | 01 · Redes WiFi / WiFi Networks | 0 | 2 | Publicada / Published |
-| 02 · Redes Móviles / Cellular Networks | 0 | 4 | Publicada / Published |
+| 02 · Redes Móviles / Cellular Networks | 0 | 5 | Publicada / Published |
 | 03 · Corto Alcance / Short-Range Radio | 0 | 1 | Publicada / Published |
 | 04 · Transferencia de Datos / Data Transfer | 0 | 3 | Publicada / Published |
 | 05 · Geolocalización / Positioning | 0 | 4 | Publicada / Published |
@@ -86,11 +86,13 @@ The library follows a progression from fundamentals to security and privacy impl
   - 02 · [¿Cómo pasa el móvil de una antena a otra sin cortar la conexión?](ES/02_RedesMoviles/02-ComoPasaElMovilDeUnaAntenaAOtra.md)
   - 03 · [¿Cómo encuentra la red a tu móvil para avisarle de una llamada si está en reposo?](ES/02_RedesMoviles/03-ComoEncuentraLaRedATuMovilEnReposo.md)
   - 04 · [¿Cómo consigue el móvil hablar por primera vez con una antena que todavía no lo conoce?](ES/02_RedesMoviles/04-ComoHablaElMovilPorPrimeraVezConUnaAntena.md)
+  - 05 · [¿Cómo viaja tu voz en una llamada por 4G o 5G si esas redes solo transportan datos?](ES/02_RedesMoviles/05-ComoViajaTuVozEnUnaLlamadaPor4GY5G.md)
 - [EN · `02_CellularNetworks`](EN/02_CellularNetworks/)
   - 01 · [How does a cell tower share its capacity among all the connected phones at once?](EN/02_CellularNetworks/01-HowACellTowerSharesItsCapacity.md)
   - 02 · [How does your phone switch from one cell tower to another without dropping the connection?](EN/02_CellularNetworks/02-HowYourPhoneHandsOverBetweenCellTowers.md)
   - 03 · [How does the network find your phone to tell it about a call when it is idle?](EN/02_CellularNetworks/03-HowTheNetworkFindsAnIdlePhone.md)
   - 04 · [How does a phone manage to talk for the first time to a cell tower that doesn't know it yet?](EN/02_CellularNetworks/04-HowAPhoneFirstTalksToACellTower.md)
+  - 05 · [How does your voice travel in a 4G or 5G call if those networks only carry data?](EN/02_CellularNetworks/05-HowYourVoiceTravelsInA4GAnd5GCall.md)
 
 ### 03 · Corto Alcance / Short-Range Radio
 

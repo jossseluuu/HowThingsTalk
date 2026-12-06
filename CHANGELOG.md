@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-06 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo viaja tu voz en una llamada por 4G o 5G si esas redes solo transportan datos?» ([`docs/ES/02_RedesMoviles/05-ComoViajaTuVozEnUnaLlamadaPor4GY5G.md`](docs/ES/02_RedesMoviles/05-ComoViajaTuVozEnUnaLlamadaPor4GY5G.md)) · Article "How does your voice travel in a 4G or 5G call if those networks only carry data?" ([`docs/EN/02_CellularNetworks/05-HowYourVoiceTravelsInA4GAnd5GCall.md`](docs/EN/02_CellularNetworks/05-HowYourVoiceTravelsInA4GAnd5GCall.md)).
+
 ## 2026-12-05 · Revisión automática · Automated review
 
 ### Añadido · Added
