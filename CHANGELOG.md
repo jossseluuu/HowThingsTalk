@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-07 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo habla una tarjeta contactless con el lector si no tiene batería?» ([`docs/ES/03_CortoAlcance/02-ComoHablaUnaTarjetaSinBateriaConElLector.md`](docs/ES/03_CortoAlcance/02-ComoHablaUnaTarjetaSinBateriaConElLector.md)) · Article "How does a contactless card talk to the reader without a battery?" ([`docs/EN/03_ShortRangeRadio/02-HowAContactlessCardTalksWithoutABattery.md`](docs/EN/03_ShortRangeRadio/02-HowAContactlessCardTalksWithoutABattery.md)).
+
 ## 2026-12-06 · Revisión automática · Automated review
 
 ### Añadido · Added
