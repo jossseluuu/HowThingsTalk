@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-08 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo decide el móvil cuándo cambiar de un punto de acceso WiFi a otro?» ([`docs/ES/01_RedesWiFi/03-ComoDecideElMovilCuandoCambiarDePuntoDeAcceso.md`](docs/ES/01_RedesWiFi/03-ComoDecideElMovilCuandoCambiarDePuntoDeAcceso.md)) · Article "How does a phone decide when to switch from one WiFi access point to another?" ([`docs/EN/01_WiFiNetworks/03-HowPhonesDecideWhenToSwitchAccessPoints.md`](docs/EN/01_WiFiNetworks/03-HowPhonesDecideWhenToSwitchAccessPoints.md)).
+
 ## 2026-12-07 · Revisión automática · Automated review
 
 ### Añadido · Added
