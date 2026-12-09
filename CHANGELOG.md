@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-09 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo consigue el móvil dar toques de vibración tan cortos y precisos?» ([`docs/ES/07_AudioYPerifericos/05-ComoVibraElMovilConToquesPrecisos.md`](docs/ES/07_AudioYPerifericos/05-ComoVibraElMovilConToquesPrecisos.md)) · Article "How does a phone produce such short, precise vibration taps?" ([`docs/EN/07_AudioAndPeripherals/05-HowAPhoneVibratesInPreciseTaps.md`](docs/EN/07_AudioAndPeripherals/05-HowAPhoneVibratesInPreciseTaps.md)).
+
 ## 2026-12-08 · Revisión automática · Automated review
 
 ### Añadido · Added

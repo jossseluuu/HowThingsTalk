@@ -44,7 +44,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 04 · Transferencia de Datos / Data Transfer | 0 | 3 | Publicada / Published |
 | 05 · Geolocalización / Positioning | 0 | 4 | Publicada / Published |
 | 06 · Almacenamiento / Storage | 0 | 2 | Publicada / Published |
-| 07 · Audio y Periféricos / Audio and Peripherals | 0 | 4 | Publicada / Published |
+| 07 · Audio y Periféricos / Audio and Peripherals | 0 | 5 | Publicada / Published |
 | 08 · Energía y Baterías / Power and Batteries | 0 | 1 | Publicada / Published |
 | 09 · IoT y Smart Home / IoT and Smart Home | 0 | 1 | Publicada / Published |
 | 10 · Seguridad y Criptografía / Security and Cryptography | 0 | 4 | Publicada / Published |
@@ -145,11 +145,13 @@ The library follows a progression from fundamentals to security and privacy impl
   - 02 · [¿Cómo convierte el micrófono del móvil el sonido en números?](ES/07_AudioYPerifericos/02-ComoConvierteElMicrofonoElSonidoEnNumeros.md)
   - 03 · [¿Por qué el altavoz del móvil apenas da graves?](ES/07_AudioYPerifericos/03-PorQueElAltavozDelMovilApenasDaGraves.md)
   - 04 · [¿Cómo sabe la pantalla táctil del móvil en qué punto la estás tocando?](ES/07_AudioYPerifericos/04-ComoSabeLaPantallaDondeLaTocas.md)
+  - 05 · [¿Cómo consigue el móvil dar toques de vibración tan cortos y precisos?](ES/07_AudioYPerifericos/05-ComoVibraElMovilConToquesPrecisos.md)
 - [EN · `07_AudioAndPeripherals`](EN/07_AudioAndPeripherals/)
   - 01 · [How can headphones remove noise by playing more sound?](EN/07_AudioAndPeripherals/01-HowHeadphonesCancelNoise.md)
   - 02 · [How does a phone microphone turn sound into numbers?](EN/07_AudioAndPeripherals/02-HowAPhoneMicrophoneTurnsSoundIntoNumbers.md)
   - 03 · [Why does a phone speaker produce so little bass?](EN/07_AudioAndPeripherals/03-WhyPhoneSpeakersHaveLittleBass.md)
   - 04 · [How does a phone's touchscreen know exactly where you are touching it?](EN/07_AudioAndPeripherals/04-HowATouchscreenKnowsWhereYouTouch.md)
+  - 05 · [How does a phone produce such short, precise vibration taps?](EN/07_AudioAndPeripherals/05-HowAPhoneVibratesInPreciseTaps.md)
 
 ### 08 · Energía y Baterías / Power and Batteries
 
