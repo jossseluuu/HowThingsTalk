@@ -45,7 +45,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 05 · Geolocalización / Positioning | 0 | 4 | Publicada / Published |
 | 06 · Almacenamiento / Storage | 0 | 2 | Publicada / Published |
 | 07 · Audio y Periféricos / Audio and Peripherals | 0 | 5 | Publicada / Published |
-| 08 · Energía y Baterías / Power and Batteries | 0 | 1 | Publicada / Published |
+| 08 · Energía y Baterías / Power and Batteries | 0 | 2 | Publicada / Published |
 | 09 · IoT y Smart Home / IoT and Smart Home | 0 | 1 | Publicada / Published |
 | 10 · Seguridad y Criptografía / Security and Cryptography | 0 | 4 | Publicada / Published |
 | 11 · Privacidad y Huella / Privacy and Footprint | 0 | 4 | Publicada / Published |
@@ -157,8 +157,10 @@ The library follows a progression from fundamentals to security and privacy impl
 
 - [ES · `08_EnergiaYBaterias`](ES/08_EnergiaYBaterias/)
   - 01 · [¿Cómo sabe el móvil qué porcentaje de batería le queda?](ES/08_EnergiaYBaterias/01-ComoSabeElMovilCuantaBateriaLeQueda.md)
+  - 02 · [¿Por qué la carga rápida del móvil se frena al acercarse al 100 %?](ES/08_EnergiaYBaterias/02-PorQueLaCargaRapidaSeFrenaAlFinal.md)
 - [EN · `08_PowerAndBatteries`](EN/08_PowerAndBatteries/)
   - 01 · [How does your phone know what percentage of battery it has left?](EN/08_PowerAndBatteries/01-HowYourPhoneKnowsItsBatteryPercentage.md)
+  - 02 · [Why does a phone's fast charging slow down as it nears 100%?](EN/08_PowerAndBatteries/02-WhyFastChargingSlowsDownNearFull.md)
 
 ### 09 · IoT y Smart Home / IoT and Smart Home
 

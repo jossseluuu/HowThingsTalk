@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-10 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Por qué la carga rápida del móvil se frena al acercarse al 100 %?» ([`docs/ES/08_EnergiaYBaterias/02-PorQueLaCargaRapidaSeFrenaAlFinal.md`](docs/ES/08_EnergiaYBaterias/02-PorQueLaCargaRapidaSeFrenaAlFinal.md)) · Article "Why does a phone's fast charging slow down as it nears 100%?" ([`docs/EN/08_PowerAndBatteries/02-WhyFastChargingSlowsDownNearFull.md`](docs/EN/08_PowerAndBatteries/02-WhyFastChargingSlowsDownNearFull.md)).
+
 ## 2026-12-09 · Revisión automática · Automated review
 
 ### Añadido · Added
