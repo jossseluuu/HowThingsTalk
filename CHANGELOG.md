@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-11 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo decide el WiFi a qué velocidad enviar cada trama?» ([`docs/ES/01_RedesWiFi/04-ComoDecideElWiFiAQueVelocidadEnviar.md`](docs/ES/01_RedesWiFi/04-ComoDecideElWiFiAQueVelocidadEnviar.md)) · Article "How does WiFi decide how fast to send each frame?" ([`docs/EN/01_WiFiNetworks/04-HowWiFiPicksItsTransmitRate.md`](docs/EN/01_WiFiNetworks/04-HowWiFiPicksItsTransmitRate.md)).
+
 ## 2026-12-10 · Revisión automática · Automated review
 
 ### Añadido · Added

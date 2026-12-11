@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 40 artículos · *40 articles*
+**Publicados · Published:** 41 artículos · *41 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -24,7 +24,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | Sección · Section | Carpetas · Folders | En revisión · In review | Publicados · Published |
 |---|---|---|---|
 | 00 · Fundamentos · Foundations | `00_Fundamentos` · `00_Foundations` | 0 | 5 |
-| 01 · Redes WiFi · WiFi Networks | `01_RedesWiFi` · `01_WiFiNetworks` | 0 | 3 |
+| 01 · Redes WiFi · WiFi Networks | `01_RedesWiFi` · `01_WiFiNetworks` | 0 | 4 |
 | 02 · Redes Móviles · Cellular Networks | `02_RedesMoviles` · `02_CellularNetworks` | 0 | 5 |
 | 03 · Corto Alcance · Short-Range Radio | `03_CortoAlcance` · `03_ShortRangeRadio` | 0 | 2 |
 | 04 · Transferencia de Datos · Data Transfer | `04_TransferenciaDeDatos` · `04_DataTransfer` | 0 | 3 |
@@ -36,7 +36,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **40** |
+| **Total** | | **0** | **41** |
 
 ### 🔨 En curso · In progress
 
@@ -90,6 +90,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-08 | [¿Cómo decide el móvil cuándo cambiar de un punto de acceso WiFi a otro?](ES/01_RedesWiFi/03-ComoDecideElMovilCuandoCambiarDePuntoDeAcceso.md) · [How does a phone decide when to switch from one WiFi access point to another?](EN/01_WiFiNetworks/03-HowPhonesDecideWhenToSwitchAccessPoints.md) | 01 · Redes WiFi · WiFi Networks |
 | 2026-12-09 | [¿Cómo consigue el móvil dar toques de vibración tan cortos y precisos?](ES/07_AudioYPerifericos/05-ComoVibraElMovilConToquesPrecisos.md) · [How does a phone produce such short, precise vibration taps?](EN/07_AudioAndPeripherals/05-HowAPhoneVibratesInPreciseTaps.md) | 07 · Audio y Periféricos · Audio and Peripherals |
 | 2026-12-10 | [¿Por qué la carga rápida del móvil se frena al acercarse al 100 %?](ES/08_EnergiaYBaterias/02-PorQueLaCargaRapidaSeFrenaAlFinal.md) · [Why does a phone's fast charging slow down as it nears 100%?](EN/08_PowerAndBatteries/02-WhyFastChargingSlowsDownNearFull.md) | 08 · Energía y Baterías · Power and Batteries |
+| 2026-12-11 | [¿Cómo decide el WiFi a qué velocidad enviar cada trama?](ES/01_RedesWiFi/04-ComoDecideElWiFiAQueVelocidadEnviar.md) · [How does WiFi decide how fast to send each frame?](EN/01_WiFiNetworks/04-HowWiFiPicksItsTransmitRate.md) | 01 · Redes WiFi · WiFi Networks |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 
