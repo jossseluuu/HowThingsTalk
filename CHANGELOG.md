@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-12 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Por qué HTTP/3 deja TCP y viaja sobre UDP?» ([`docs/ES/04_TransferenciaDeDatos/04-PorQueHTTP3DejaTCPYViajaSobreUDP.md`](docs/ES/04_TransferenciaDeDatos/04-PorQueHTTP3DejaTCPYViajaSobreUDP.md)) · Article "Why does HTTP/3 leave TCP behind and run over UDP?" ([`docs/EN/04_DataTransfer/04-WhyHTTP3LeavesTCPAndRunsOverUDP.md`](docs/EN/04_DataTransfer/04-WhyHTTP3LeavesTCPAndRunsOverUDP.md)).
+
 ## 2026-12-11 · Revisión automática · Automated review
 
 ### Añadido · Added
