@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-13 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo sabe el móvil hacia qué lado lo has girado para rotar la pantalla?» ([`docs/ES/07_AudioYPerifericos/06-ComoSabeElMovilCuandoGirarLaPantalla.md`](docs/ES/07_AudioYPerifericos/06-ComoSabeElMovilCuandoGirarLaPantalla.md)) · Article "How does a phone know which way you have turned it, so it can rotate the screen?" ([`docs/EN/07_AudioAndPeripherals/06-HowAPhoneKnowsWhenToRotateTheScreen.md`](docs/EN/07_AudioAndPeripherals/06-HowAPhoneKnowsWhenToRotateTheScreen.md)).
+
 ## 2026-12-12 · Revisión automática · Automated review
 
 ### Añadido · Added
