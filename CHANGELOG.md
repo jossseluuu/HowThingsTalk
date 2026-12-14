@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-14 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo llega un mensaje de aparato en aparato en una red Thread de casa, y qué pasa si desenchufas uno?» ([`docs/ES/09_IOT/02-ComoSaltanLosMensajesEnUnaRedThread.md`](docs/ES/09_IOT/02-ComoSaltanLosMensajesEnUnaRedThread.md)) · Article "How does a message hop from device to device in a home Thread network, and what happens if you unplug one?" ([`docs/EN/09_IOT/02-HowMessagesHopThroughAThreadMesh.md`](docs/EN/09_IOT/02-HowMessagesHopThroughAThreadMesh.md)).
+
 ## 2026-12-13 · Revisión automática · Automated review
 
 ### Añadido · Added

@@ -46,7 +46,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 06 · Almacenamiento / Storage | 0 | 2 | Publicada / Published |
 | 07 · Audio y Periféricos / Audio and Peripherals | 0 | 6 | Publicada / Published |
 | 08 · Energía y Baterías / Power and Batteries | 0 | 2 | Publicada / Published |
-| 09 · IoT y Smart Home / IoT and Smart Home | 0 | 1 | Publicada / Published |
+| 09 · IoT y Smart Home / IoT and Smart Home | 0 | 2 | Publicada / Published |
 | 10 · Seguridad y Criptografía / Security and Cryptography | 0 | 4 | Publicada / Published |
 | 11 · Privacidad y Huella / Privacy and Footprint | 0 | 4 | Publicada / Published |
 | 99 · Referencia / Reference | 0 | 0 | Sin artículos / No articles |
@@ -172,8 +172,10 @@ The library follows a progression from fundamentals to security and privacy impl
 
 - [ES · `09_IOT`](ES/09_IOT/)
   - 01 · [¿Por qué una bombilla inteligente pasa por un servidor lejano para encenderse desde la misma habitación?](ES/09_IOT/01-PorQueLaBombillaInteligentePasaPorLaNube.md)
+  - 02 · [¿Cómo llega un mensaje de aparato en aparato en una red Thread de casa, y qué pasa si desenchufas uno?](ES/09_IOT/02-ComoSaltanLosMensajesEnUnaRedThread.md)
 - [EN · `09_IOT`](EN/09_IOT/)
   - 01 · [Why does a smart bulb go through a distant server to turn on from the same room?](EN/09_IOT/01-WhySmartBulbsGoThroughTheCloud.md)
+  - 02 · [How does a message hop from device to device in a home Thread network, and what happens if you unplug one?](EN/09_IOT/02-HowMessagesHopThroughAThreadMesh.md)
 
 ### 10 · Seguridad y Criptografía / Security and Cryptography
 
