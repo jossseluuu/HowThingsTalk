@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 44 artículos · *44 articles*
+**Publicados · Published:** 45 artículos · *45 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -25,7 +25,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 |---|---|---|---|
 | 00 · Fundamentos · Foundations | `00_Fundamentos` · `00_Foundations` | 0 | 5 |
 | 01 · Redes WiFi · WiFi Networks | `01_RedesWiFi` · `01_WiFiNetworks` | 0 | 4 |
-| 02 · Redes Móviles · Cellular Networks | `02_RedesMoviles` · `02_CellularNetworks` | 0 | 5 |
+| 02 · Redes Móviles · Cellular Networks | `02_RedesMoviles` · `02_CellularNetworks` | 0 | 6 |
 | 03 · Corto Alcance · Short-Range Radio | `03_CortoAlcance` · `03_ShortRangeRadio` | 0 | 2 |
 | 04 · Transferencia de Datos · Data Transfer | `04_TransferenciaDeDatos` · `04_DataTransfer` | 0 | 4 |
 | 05 · Geolocalización · Positioning | `05_Geolocalizacion` · `05_Positioning` | 0 | 4 |
@@ -36,7 +36,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **44** |
+| **Total** | | **0** | **45** |
 
 ### 🔨 En curso · In progress
 
@@ -94,6 +94,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-12 | [¿Por qué HTTP/3 deja TCP y viaja sobre UDP?](ES/04_TransferenciaDeDatos/04-PorQueHTTP3DejaTCPYViajaSobreUDP.md) · [Why does HTTP/3 leave TCP behind and run over UDP?](EN/04_DataTransfer/04-WhyHTTP3LeavesTCPAndRunsOverUDP.md) | 04 · Transferencia de Datos · Data Transfer |
 | 2026-12-13 | [¿Cómo sabe el móvil hacia qué lado lo has girado para rotar la pantalla?](ES/07_AudioYPerifericos/06-ComoSabeElMovilCuandoGirarLaPantalla.md) · [How does a phone know which way you have turned it, so it can rotate the screen?](EN/07_AudioAndPeripherals/06-HowAPhoneKnowsWhenToRotateTheScreen.md) | 07 · Audio y Periféricos · Audio and Peripherals |
 | 2026-12-14 | [¿Cómo llega un mensaje de aparato en aparato en una red Thread de casa, y qué pasa si desenchufas uno?](ES/09_IOT/02-ComoSaltanLosMensajesEnUnaRedThread.md) · [How does a message hop from device to device in a home Thread network, and what happens if you unplug one?](EN/09_IOT/02-HowMessagesHopThroughAThreadMesh.md) | 09 · IoT y Smart Home · IoT and Smart Home |
+| 2026-12-15 | [¿Cómo decide el móvil con cuánta potencia transmitir hacia la antena, y por qué gasta más con poca cobertura?](ES/02_RedesMoviles/06-ComoDecideElMovilConCuantaPotenciaTransmitir.md) · [How does a phone decide how much power to transmit to the cell tower, and why does it use more with poor coverage?](EN/02_CellularNetworks/06-HowAPhoneDecidesItsTransmitPower.md) | 02 · Redes Móviles · Cellular Networks |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 

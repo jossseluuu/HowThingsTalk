@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-15 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo decide el móvil con cuánta potencia transmitir hacia la antena, y por qué gasta más con poca cobertura?» ([`docs/ES/02_RedesMoviles/06-ComoDecideElMovilConCuantaPotenciaTransmitir.md`](docs/ES/02_RedesMoviles/06-ComoDecideElMovilConCuantaPotenciaTransmitir.md)) · Article "How does a phone decide how much power to transmit to the cell tower, and why does it use more with poor coverage?" ([`docs/EN/02_CellularNetworks/06-HowAPhoneDecidesItsTransmitPower.md`](docs/EN/02_CellularNetworks/06-HowAPhoneDecidesItsTransmitPower.md)).
+
 ## 2026-12-14 · Revisión automática · Automated review
 
 ### Añadido · Added
