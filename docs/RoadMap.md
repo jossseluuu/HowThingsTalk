@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 45 artículos · *45 articles*
+**Publicados · Published:** 46 artículos · *46 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -32,11 +32,11 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 06 · Almacenamiento · Storage | `06_Almacenamiento` · `06_Storage` | 0 | 2 |
 | 07 · Audio y Periféricos · Audio and Peripherals | `07_AudioYPerifericos` · `07_AudioAndPeripherals` | 0 | 6 |
 | 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 2 |
-| 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 2 |
+| 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 3 |
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **45** |
+| **Total** | | **0** | **46** |
 
 ### 🔨 En curso · In progress
 
@@ -95,6 +95,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-13 | [¿Cómo sabe el móvil hacia qué lado lo has girado para rotar la pantalla?](ES/07_AudioYPerifericos/06-ComoSabeElMovilCuandoGirarLaPantalla.md) · [How does a phone know which way you have turned it, so it can rotate the screen?](EN/07_AudioAndPeripherals/06-HowAPhoneKnowsWhenToRotateTheScreen.md) | 07 · Audio y Periféricos · Audio and Peripherals |
 | 2026-12-14 | [¿Cómo llega un mensaje de aparato en aparato en una red Thread de casa, y qué pasa si desenchufas uno?](ES/09_IOT/02-ComoSaltanLosMensajesEnUnaRedThread.md) · [How does a message hop from device to device in a home Thread network, and what happens if you unplug one?](EN/09_IOT/02-HowMessagesHopThroughAThreadMesh.md) | 09 · IoT y Smart Home · IoT and Smart Home |
 | 2026-12-15 | [¿Cómo decide el móvil con cuánta potencia transmitir hacia la antena, y por qué gasta más con poca cobertura?](ES/02_RedesMoviles/06-ComoDecideElMovilConCuantaPotenciaTransmitir.md) · [How does a phone decide how much power to transmit to the cell tower, and why does it use more with poor coverage?](EN/02_CellularNetworks/06-HowAPhoneDecidesItsTransmitPower.md) | 02 · Redes Móviles · Cellular Networks |
+| 2026-12-16 | [¿Cómo se une un aparato Matter a tu casa con solo escanear su código QR?](ES/09_IOT/03-ComoSeUneUnAparatoMatterATuCasa.md) · [How does a Matter device join your home just by scanning its QR code?](EN/09_IOT/03-HowAMatterDeviceJoinsYourHome.md) | 09 · IoT y Smart Home · IoT and Smart Home |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 

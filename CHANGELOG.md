@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-16 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo se une un aparato Matter a tu casa con solo escanear su código QR?» ([`docs/ES/09_IOT/03-ComoSeUneUnAparatoMatterATuCasa.md`](docs/ES/09_IOT/03-ComoSeUneUnAparatoMatterATuCasa.md)) · Article "How does a Matter device join your home just by scanning its QR code?" ([`docs/EN/09_IOT/03-HowAMatterDeviceJoinsYourHome.md`](docs/EN/09_IOT/03-HowAMatterDeviceJoinsYourHome.md)).
+
 ## 2026-12-15 · Revisión automática · Automated review
 
 ### Añadido · Added
