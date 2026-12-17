@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-17 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo acuerdan el cargador USB-C y el móvil a qué tensión cargar?» ([`docs/ES/08_EnergiaYBaterias/03-ComoAcuerdanElCargadorYElMovilLaTension.md`](docs/ES/08_EnergiaYBaterias/03-ComoAcuerdanElCargadorYElMovilLaTension.md)) · Article "How do a USB-C charger and a phone agree on what voltage to use?" ([`docs/EN/08_PowerAndBatteries/03-HowAChargerAndPhoneAgreeOnVoltage.md`](docs/EN/08_PowerAndBatteries/03-HowAChargerAndPhoneAgreeOnVoltage.md)).
+
 ## 2026-12-16 · Revisión automática · Automated review
 
 ### Añadido · Added
