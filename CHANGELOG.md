@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-18 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo aguanta años con una pila de botón un sensor de casa que sigue conectado a la red?» ([`docs/ES/09_IOT/04-ComoDuraTantoLaPilaDeUnSensorDeCasa.md`](docs/ES/09_IOT/04-ComoDuraTantoLaPilaDeUnSensorDeCasa.md)) · Article "How does a smart home sensor last for years on a coin cell while staying connected to the network?" ([`docs/EN/09_IOT/04-HowSmartHomeSensorsLastYearsOnABattery.md`](docs/EN/09_IOT/04-HowSmartHomeSensorsLastYearsOnABattery.md)).
+
 ## 2026-12-17 · Revisión automática · Automated review
 
 ### Añadido · Added
