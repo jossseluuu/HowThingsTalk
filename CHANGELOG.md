@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-19 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo concentra el router WiFi su señal en tu móvil si sus antenas no se mueven?» ([`docs/ES/01_RedesWiFi/05-ComoConcentraElRouterWiFiSuSenalEnTuMovil.md`](docs/ES/01_RedesWiFi/05-ComoConcentraElRouterWiFiSuSenalEnTuMovil.md)) · Article "How does a WiFi router focus its signal on your phone when its antennas don't move?" ([`docs/EN/01_WiFiNetworks/05-HowAWiFiRouterFocusesItsSignalOnYourPhone.md`](docs/EN/01_WiFiNetworks/05-HowAWiFiRouterFocusesItsSignalOnYourPhone.md)).
+
 ## 2026-12-18 · Revisión automática · Automated review
 
 ### Añadido · Added

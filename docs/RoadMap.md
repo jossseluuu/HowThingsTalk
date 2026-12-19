@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 48 artículos · *48 articles*
+**Publicados · Published:** 49 artículos · *49 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -24,7 +24,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | Sección · Section | Carpetas · Folders | En revisión · In review | Publicados · Published |
 |---|---|---|---|
 | 00 · Fundamentos · Foundations | `00_Fundamentos` · `00_Foundations` | 0 | 5 |
-| 01 · Redes WiFi · WiFi Networks | `01_RedesWiFi` · `01_WiFiNetworks` | 0 | 4 |
+| 01 · Redes WiFi · WiFi Networks | `01_RedesWiFi` · `01_WiFiNetworks` | 0 | 5 |
 | 02 · Redes Móviles · Cellular Networks | `02_RedesMoviles` · `02_CellularNetworks` | 0 | 6 |
 | 03 · Corto Alcance · Short-Range Radio | `03_CortoAlcance` · `03_ShortRangeRadio` | 0 | 2 |
 | 04 · Transferencia de Datos · Data Transfer | `04_TransferenciaDeDatos` · `04_DataTransfer` | 0 | 4 |
@@ -36,7 +36,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **48** |
+| **Total** | | **0** | **49** |
 
 ### 🔨 En curso · In progress
 
@@ -98,6 +98,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-16 | [¿Cómo se une un aparato Matter a tu casa con solo escanear su código QR?](ES/09_IOT/03-ComoSeUneUnAparatoMatterATuCasa.md) · [How does a Matter device join your home just by scanning its QR code?](EN/09_IOT/03-HowAMatterDeviceJoinsYourHome.md) | 09 · IoT y Smart Home · IoT and Smart Home |
 | 2026-12-17 | [¿Cómo acuerdan el cargador USB-C y el móvil a qué tensión cargar?](ES/08_EnergiaYBaterias/03-ComoAcuerdanElCargadorYElMovilLaTension.md) · [How do a USB-C charger and a phone agree on what voltage to use?](EN/08_PowerAndBatteries/03-HowAChargerAndPhoneAgreeOnVoltage.md) | 08 · Energía y Baterías · Power and Batteries |
 | 2026-12-18 | [¿Cómo aguanta años con una pila de botón un sensor de casa que sigue conectado a la red?](ES/09_IOT/04-ComoDuraTantoLaPilaDeUnSensorDeCasa.md) · [How does a smart home sensor last for years on a coin cell while staying connected to the network?](EN/09_IOT/04-HowSmartHomeSensorsLastYearsOnABattery.md) | 09 · IoT y Smart Home · IoT and Smart Home |
+| 2026-12-19 | [¿Cómo concentra el router WiFi su señal en tu móvil si sus antenas no se mueven?](ES/01_RedesWiFi/05-ComoConcentraElRouterWiFiSuSenalEnTuMovil.md) · [How does a WiFi router focus its signal on your phone when its antennas don't move?](EN/01_WiFiNetworks/05-HowAWiFiRouterFocusesItsSignalOnYourPhone.md) | 01 · Redes WiFi · WiFi Networks |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 
