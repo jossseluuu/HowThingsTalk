@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-20 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo carga el cargador inalámbrico el móvil sin ningún contacto eléctrico?» ([`docs/ES/08_EnergiaYBaterias/04-ComoCargaElMovilSinCables.md`](docs/ES/08_EnergiaYBaterias/04-ComoCargaElMovilSinCables.md)) · Article "How does a wireless charger power a phone without any electrical contact?" ([`docs/EN/08_PowerAndBatteries/04-HowAWirelessChargerPowersAPhone.md`](docs/EN/08_PowerAndBatteries/04-HowAWirelessChargerPowersAPhone.md)).
+
 ## 2026-12-19 · Revisión automática · Automated review
 
 ### Añadido · Added
