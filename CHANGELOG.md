@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-21 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Por qué la memoria del móvil escribe muy rápido al principio de una copia larga y luego se frena?» ([`docs/ES/06_Almacenamiento/03-PorQueLaMemoriaDelMovilSeFrenaEnCopiasLargas.md`](docs/ES/06_Almacenamiento/03-PorQueLaMemoriaDelMovilSeFrenaEnCopiasLargas.md)) · Article "Why does phone storage write very fast at the start of a long copy and then slow down?" ([`docs/EN/06_Storage/03-WhyPhoneStorageSlowsDownInLongWrites.md`](docs/EN/06_Storage/03-WhyPhoneStorageSlowsDownInLongWrites.md)).
+
 ## 2026-12-20 · Revisión automática · Automated review
 
 ### Añadido · Added

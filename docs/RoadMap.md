@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 50 artículos · *50 articles*
+**Publicados · Published:** 51 artículos · *51 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -29,14 +29,14 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 03 · Corto Alcance · Short-Range Radio | `03_CortoAlcance` · `03_ShortRangeRadio` | 0 | 2 |
 | 04 · Transferencia de Datos · Data Transfer | `04_TransferenciaDeDatos` · `04_DataTransfer` | 0 | 4 |
 | 05 · Geolocalización · Positioning | `05_Geolocalizacion` · `05_Positioning` | 0 | 4 |
-| 06 · Almacenamiento · Storage | `06_Almacenamiento` · `06_Storage` | 0 | 2 |
+| 06 · Almacenamiento · Storage | `06_Almacenamiento` · `06_Storage` | 0 | 3 |
 | 07 · Audio y Periféricos · Audio and Peripherals | `07_AudioYPerifericos` · `07_AudioAndPeripherals` | 0 | 6 |
 | 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 4 |
 | 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 4 |
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **50** |
+| **Total** | | **0** | **51** |
 
 ### 🔨 En curso · In progress
 
@@ -100,6 +100,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-18 | [¿Cómo aguanta años con una pila de botón un sensor de casa que sigue conectado a la red?](ES/09_IOT/04-ComoDuraTantoLaPilaDeUnSensorDeCasa.md) · [How does a smart home sensor last for years on a coin cell while staying connected to the network?](EN/09_IOT/04-HowSmartHomeSensorsLastYearsOnABattery.md) | 09 · IoT y Smart Home · IoT and Smart Home |
 | 2026-12-19 | [¿Cómo concentra el router WiFi su señal en tu móvil si sus antenas no se mueven?](ES/01_RedesWiFi/05-ComoConcentraElRouterWiFiSuSenalEnTuMovil.md) · [How does a WiFi router focus its signal on your phone when its antennas don't move?](EN/01_WiFiNetworks/05-HowAWiFiRouterFocusesItsSignalOnYourPhone.md) | 01 · Redes WiFi · WiFi Networks |
 | 2026-12-20 | [¿Cómo carga el cargador inalámbrico el móvil sin ningún contacto eléctrico?](ES/08_EnergiaYBaterias/04-ComoCargaElMovilSinCables.md) · [How does a wireless charger power a phone without any electrical contact?](EN/08_PowerAndBatteries/04-HowAWirelessChargerPowersAPhone.md) | 08 · Energía y Baterías · Power and Batteries |
+| 2026-12-21 | [¿Por qué la memoria del móvil escribe muy rápido al principio de una copia larga y luego se frena?](ES/06_Almacenamiento/03-PorQueLaMemoriaDelMovilSeFrenaEnCopiasLargas.md) · [Why does phone storage write very fast at the start of a long copy and then slow down?](EN/06_Storage/03-WhyPhoneStorageSlowsDownInLongWrites.md) | 06 · Almacenamiento · Storage |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 
