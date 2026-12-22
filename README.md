@@ -114,7 +114,7 @@ Las carpetas y los archivos usan PascalCase, sin espacios, tildes ni eñes, y ca
 
 | Sección | Artículos publicados |
 |---|---|
-| 00 · Fundamentos | 5 |
+| 00 · Fundamentos | 6 |
 | 01 · Redes WiFi | 5 |
 | 02 · Redes Móviles | 6 |
 | 03 · Corto Alcance | 2 |
@@ -127,7 +127,7 @@ Las carpetas y los archivos usan PascalCase, sin espacios, tildes ni eñes, y ca
 | 10 · Seguridad y Criptografía | 4 |
 | 11 · Privacidad y Huella | 4 |
 | 99 · Referencia | 0 |
-| **Total** | **51** |
+| **Total** | **52** |
 
 ## ¿Cómo se escribe aquí?
 
@@ -275,7 +275,7 @@ Folders and files use PascalCase, with no spaces or accented characters, and eve
 
 | Section | Published articles |
 |---|---|
-| 00 · Foundations | 5 |
+| 00 · Foundations | 6 |
 | 01 · WiFi Networks | 5 |
 | 02 · Cellular Networks | 6 |
 | 03 · Short-Range Radio | 2 |
@@ -288,7 +288,7 @@ Folders and files use PascalCase, with no spaces or accented characters, and eve
 | 10 · Security and Cryptography | 4 |
 | 11 · Privacy and Footprint | 4 |
 | 99 · Reference | 0 |
-| **Total** | **51** |
+| **Total** | **52** |
 
 ### How we write
 

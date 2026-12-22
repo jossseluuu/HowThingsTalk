@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-22 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo sintoniza un receptor de radio un solo canal entre todas las señales que llegan a su antena?» ([`docs/ES/00_Fundamentos/06-ComoAislaElReceptorUnSoloCanalDeRadio.md`](docs/ES/00_Fundamentos/06-ComoAislaElReceptorUnSoloCanalDeRadio.md)) · Article "How does a radio receiver tune in a single channel among all the signals reaching its antenna?" ([`docs/EN/00_Foundations/06-HowARadioReceiverPicksOutOneChannel.md`](docs/EN/00_Foundations/06-HowARadioReceiverPicksOutOneChannel.md)).
+
 ## 2026-12-21 · Revisión automática · Automated review
 
 ### Añadido · Added
