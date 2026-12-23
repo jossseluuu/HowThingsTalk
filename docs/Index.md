@@ -41,7 +41,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 01 · Redes WiFi / WiFi Networks | 0 | 5 | Publicada / Published |
 | 02 · Redes Móviles / Cellular Networks | 0 | 6 | Publicada / Published |
 | 03 · Corto Alcance / Short-Range Radio | 0 | 2 | Publicada / Published |
-| 04 · Transferencia de Datos / Data Transfer | 0 | 4 | Publicada / Published |
+| 04 · Transferencia de Datos / Data Transfer | 0 | 5 | Publicada / Published |
 | 05 · Geolocalización / Positioning | 0 | 4 | Publicada / Published |
 | 06 · Almacenamiento / Storage | 0 | 3 | Publicada / Published |
 | 07 · Audio y Periféricos / Audio and Peripherals | 0 | 6 | Publicada / Published |
@@ -120,11 +120,13 @@ The library follows a progression from fundamentals to security and privacy impl
   - 02 · [¿Cómo sabe TCP a qué velocidad puede enviar sin saturar la red?](ES/04_TransferenciaDeDatos/02-ComoSabeTCPAQueVelocidadEnviar.md)
   - 03 · [¿Por qué la calidad de un vídeo en streaming cambia sola según tu conexión?](ES/04_TransferenciaDeDatos/03-PorQueElStreamingCambiaDeCalidad.md)
   - 04 · [¿Por qué HTTP/3 deja TCP y viaja sobre UDP?](ES/04_TransferenciaDeDatos/04-PorQueHTTP3DejaTCPYViajaSobreUDP.md)
+  - 05 · [¿Cómo encuentra el móvil la dirección IP de una web a partir de su nombre?](ES/04_TransferenciaDeDatos/05-ComoEncuentraElMovilLaIPDeUnaWeb.md)
 - [EN · `04_DataTransfer`](EN/04_DataTransfer/)
   - 01 · [How does TCP deliver data in order when packets arrive out of order?](EN/04_DataTransfer/01-HowTCPDeliversDataInOrder.md)
   - 02 · [How does TCP know how fast it can send without overloading the network?](EN/04_DataTransfer/02-HowTCPDecidesHowFastToSend.md)
   - 03 · [Why does streaming video quality change on its own with your connection?](EN/04_DataTransfer/03-WhyStreamingVideoChangesQuality.md)
   - 04 · [Why does HTTP/3 leave TCP behind and run over UDP?](EN/04_DataTransfer/04-WhyHTTP3LeavesTCPAndRunsOverUDP.md)
+  - 05 · [How does your phone find a website's IP address from its name?](EN/04_DataTransfer/05-HowYourPhoneFindsAWebsitesIPAddress.md)
 
 ### 05 · Geolocalización / Positioning
 

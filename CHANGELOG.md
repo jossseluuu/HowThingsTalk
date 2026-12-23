@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-23 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo encuentra el móvil la dirección IP de una web a partir de su nombre?» ([`docs/ES/04_TransferenciaDeDatos/05-ComoEncuentraElMovilLaIPDeUnaWeb.md`](docs/ES/04_TransferenciaDeDatos/05-ComoEncuentraElMovilLaIPDeUnaWeb.md)) · Article "How does your phone find a website's IP address from its name?" ([`docs/EN/04_DataTransfer/05-HowYourPhoneFindsAWebsitesIPAddress.md`](docs/EN/04_DataTransfer/05-HowYourPhoneFindsAWebsitesIPAddress.md)).
+
 ## 2026-12-22 · Revisión automática · Automated review
 
 ### Añadido · Added
