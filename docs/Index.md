@@ -42,7 +42,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 02 · Redes Móviles / Cellular Networks | 0 | 6 | Publicada / Published |
 | 03 · Corto Alcance / Short-Range Radio | 0 | 2 | Publicada / Published |
 | 04 · Transferencia de Datos / Data Transfer | 0 | 5 | Publicada / Published |
-| 05 · Geolocalización / Positioning | 0 | 4 | Publicada / Published |
+| 05 · Geolocalización / Positioning | 0 | 5 | Publicada / Published |
 | 06 · Almacenamiento / Storage | 0 | 3 | Publicada / Published |
 | 07 · Audio y Periféricos / Audio and Peripherals | 0 | 6 | Publicada / Published |
 | 08 · Energía y Baterías / Power and Batteries | 0 | 4 | Publicada / Published |
@@ -135,11 +135,13 @@ The library follows a progression from fundamentals to security and privacy impl
   - 02 · [¿Cómo sabe el móvil dónde está con el GPS apagado y sin conectarse a ninguna red WiFi?](ES/05_Geolocalizacion/02-ComoTeLocalizaElMovilSinGPS.md)
   - 03 · [¿Cómo ayuda la red móvil al GPS del teléfono a encontrar tu posición en pocos segundos?](ES/05_Geolocalizacion/03-ComoAyudaLaRedMovilAlGPSAArrancar.md)
   - 04 · [¿Por qué los móviles recientes escuchan el GPS en dos frecuencias?](ES/05_Geolocalizacion/04-PorQueElGPSDelMovilUsaDosFrecuencias.md)
+  - 05 · [¿Cómo sabe el móvil en qué planta de un edificio estás?](ES/05_Geolocalizacion/05-ComoSabeElMovilEnQuePlantaEstas.md)
 - [EN · `05_Positioning`](EN/05_Positioning/)
   - 01 · [How does a GPS receiver work out its position from satellite signals?](EN/05_Positioning/01-HowGPSComputesYourPosition.md)
   - 02 · [How does your phone know where it is with GPS off and without joining any WiFi network?](EN/05_Positioning/02-HowYourPhoneFindsItselfWithoutGPS.md)
   - 03 · [How does the mobile network help a phone's GPS find your position in a few seconds?](EN/05_Positioning/03-HowTheNetworkHelpsGPSFindYouFast.md)
   - 04 · [Why do recent phones listen to GPS on two frequencies?](EN/05_Positioning/04-WhyPhoneGPSUsesTwoFrequencies.md)
+  - 05 · [How does a phone know which floor of a building you are on?](EN/05_Positioning/05-HowAPhoneKnowsWhichFloorYouAreOn.md)
 
 ### 06 · Almacenamiento / Storage
 

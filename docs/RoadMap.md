@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 53 artículos · *53 articles*
+**Publicados · Published:** 54 artículos · *54 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -28,7 +28,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 02 · Redes Móviles · Cellular Networks | `02_RedesMoviles` · `02_CellularNetworks` | 0 | 6 |
 | 03 · Corto Alcance · Short-Range Radio | `03_CortoAlcance` · `03_ShortRangeRadio` | 0 | 2 |
 | 04 · Transferencia de Datos · Data Transfer | `04_TransferenciaDeDatos` · `04_DataTransfer` | 0 | 5 |
-| 05 · Geolocalización · Positioning | `05_Geolocalizacion` · `05_Positioning` | 0 | 4 |
+| 05 · Geolocalización · Positioning | `05_Geolocalizacion` · `05_Positioning` | 0 | 5 |
 | 06 · Almacenamiento · Storage | `06_Almacenamiento` · `06_Storage` | 0 | 3 |
 | 07 · Audio y Periféricos · Audio and Peripherals | `07_AudioYPerifericos` · `07_AudioAndPeripherals` | 0 | 6 |
 | 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 4 |
@@ -36,7 +36,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **53** |
+| **Total** | | **0** | **54** |
 
 ### 🔨 En curso · In progress
 
@@ -103,6 +103,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-21 | [¿Por qué la memoria del móvil escribe muy rápido al principio de una copia larga y luego se frena?](ES/06_Almacenamiento/03-PorQueLaMemoriaDelMovilSeFrenaEnCopiasLargas.md) · [Why does phone storage write very fast at the start of a long copy and then slow down?](EN/06_Storage/03-WhyPhoneStorageSlowsDownInLongWrites.md) | 06 · Almacenamiento · Storage |
 | 2026-12-22 | [¿Cómo sintoniza un receptor de radio un solo canal entre todas las señales que llegan a su antena?](ES/00_Fundamentos/06-ComoAislaElReceptorUnSoloCanalDeRadio.md) · [How does a radio receiver tune in a single channel among all the signals reaching its antenna?](EN/00_Foundations/06-HowARadioReceiverPicksOutOneChannel.md) | 00 · Fundamentos · Foundations |
 | 2026-12-23 | [¿Cómo encuentra el móvil la dirección IP de una web a partir de su nombre?](ES/04_TransferenciaDeDatos/05-ComoEncuentraElMovilLaIPDeUnaWeb.md) · [How does your phone find a website's IP address from its name?](EN/04_DataTransfer/05-HowYourPhoneFindsAWebsitesIPAddress.md) | 04 · Transferencia de Datos · Data Transfer |
+| 2026-12-24 | [¿Cómo sabe el móvil en qué planta de un edificio estás?](ES/05_Geolocalizacion/05-ComoSabeElMovilEnQuePlantaEstas.md) · [How does a phone know which floor of a building you are on?](EN/05_Positioning/05-HowAPhoneKnowsWhichFloorYouAreOn.md) | 05 · Geolocalización · Positioning |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 

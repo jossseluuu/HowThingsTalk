@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-24 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo sabe el móvil en qué planta de un edificio estás?» ([`docs/ES/05_Geolocalizacion/05-ComoSabeElMovilEnQuePlantaEstas.md`](docs/ES/05_Geolocalizacion/05-ComoSabeElMovilEnQuePlantaEstas.md)) · Article "How does a phone know which floor of a building you are on?" ([`docs/EN/05_Positioning/05-HowAPhoneKnowsWhichFloorYouAreOn.md`](docs/EN/05_Positioning/05-HowAPhoneKnowsWhichFloorYouAreOn.md)).
+
 ## 2026-12-23 · Revisión automática · Automated review
 
 ### Añadido · Added
