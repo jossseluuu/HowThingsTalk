@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-25 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Por qué la batería del móvil guarda menos carga a medida que envejece?» ([`docs/ES/08_EnergiaYBaterias/05-PorQueLaBateriaPierdeCapacidadConLosAnos.md`](docs/ES/08_EnergiaYBaterias/05-PorQueLaBateriaPierdeCapacidadConLosAnos.md)) · Article "Why does a phone battery hold less charge as it ages?" ([`docs/EN/08_PowerAndBatteries/05-WhyABatteryHoldsLessChargeAsItAges.md`](docs/EN/08_PowerAndBatteries/05-WhyABatteryHoldsLessChargeAsItAges.md)).
+
 ## 2026-12-24 · Revisión automática · Automated review
 
 ### Añadido · Added

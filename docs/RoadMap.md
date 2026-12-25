@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 54 artículos · *54 articles*
+**Publicados · Published:** 55 artículos · *55 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -31,12 +31,12 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 05 · Geolocalización · Positioning | `05_Geolocalizacion` · `05_Positioning` | 0 | 5 |
 | 06 · Almacenamiento · Storage | `06_Almacenamiento` · `06_Storage` | 0 | 3 |
 | 07 · Audio y Periféricos · Audio and Peripherals | `07_AudioYPerifericos` · `07_AudioAndPeripherals` | 0 | 6 |
-| 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 4 |
+| 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 5 |
 | 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 4 |
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **54** |
+| **Total** | | **0** | **55** |
 
 ### 🔨 En curso · In progress
 
@@ -104,6 +104,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-22 | [¿Cómo sintoniza un receptor de radio un solo canal entre todas las señales que llegan a su antena?](ES/00_Fundamentos/06-ComoAislaElReceptorUnSoloCanalDeRadio.md) · [How does a radio receiver tune in a single channel among all the signals reaching its antenna?](EN/00_Foundations/06-HowARadioReceiverPicksOutOneChannel.md) | 00 · Fundamentos · Foundations |
 | 2026-12-23 | [¿Cómo encuentra el móvil la dirección IP de una web a partir de su nombre?](ES/04_TransferenciaDeDatos/05-ComoEncuentraElMovilLaIPDeUnaWeb.md) · [How does your phone find a website's IP address from its name?](EN/04_DataTransfer/05-HowYourPhoneFindsAWebsitesIPAddress.md) | 04 · Transferencia de Datos · Data Transfer |
 | 2026-12-24 | [¿Cómo sabe el móvil en qué planta de un edificio estás?](ES/05_Geolocalizacion/05-ComoSabeElMovilEnQuePlantaEstas.md) · [How does a phone know which floor of a building you are on?](EN/05_Positioning/05-HowAPhoneKnowsWhichFloorYouAreOn.md) | 05 · Geolocalización · Positioning |
+| 2026-12-25 | [¿Por qué la batería del móvil guarda menos carga a medida que envejece?](ES/08_EnergiaYBaterias/05-PorQueLaBateriaPierdeCapacidadConLosAnos.md) · [Why does a phone battery hold less charge as it ages?](EN/08_PowerAndBatteries/05-WhyABatteryHoldsLessChargeAsItAges.md) | 08 · Energía y Baterías · Power and Batteries |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 
