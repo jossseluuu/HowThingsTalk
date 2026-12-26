@@ -46,7 +46,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 06 · Almacenamiento / Storage | 0 | 3 | Publicada / Published |
 | 07 · Audio y Periféricos / Audio and Peripherals | 0 | 6 | Publicada / Published |
 | 08 · Energía y Baterías / Power and Batteries | 0 | 5 | Publicada / Published |
-| 09 · IoT y Smart Home / IoT and Smart Home | 0 | 4 | Publicada / Published |
+| 09 · IoT y Smart Home / IoT and Smart Home | 0 | 5 | Publicada / Published |
 | 10 · Seguridad y Criptografía / Security and Cryptography | 0 | 4 | Publicada / Published |
 | 11 · Privacidad y Huella / Privacy and Footprint | 0 | 4 | Publicada / Published |
 | 99 · Referencia / Reference | 0 | 0 | Sin artículos / No articles |
@@ -193,11 +193,13 @@ The library follows a progression from fundamentals to security and privacy impl
   - 02 · [¿Cómo llega un mensaje de aparato en aparato en una red Thread de casa, y qué pasa si desenchufas uno?](ES/09_IOT/02-ComoSaltanLosMensajesEnUnaRedThread.md)
   - 03 · [¿Cómo se une un aparato Matter a tu casa con solo escanear su código QR?](ES/09_IOT/03-ComoSeUneUnAparatoMatterATuCasa.md)
   - 04 · [¿Cómo aguanta años con una pila de botón un sensor de casa que sigue conectado a la red?](ES/09_IOT/04-ComoDuraTantoLaPilaDeUnSensorDeCasa.md)
+  - 05 · [¿Cómo actualiza su firmware un aparato de casa inteligente sin quedarse inservible si algo falla a mitad?](ES/09_IOT/05-ComoSeActualizaUnAparatoDeCasaSinQuedarseInservible.md)
 - [EN · `09_IOT`](EN/09_IOT/)
   - 01 · [Why does a smart bulb go through a distant server to turn on from the same room?](EN/09_IOT/01-WhySmartBulbsGoThroughTheCloud.md)
   - 02 · [How does a message hop from device to device in a home Thread network, and what happens if you unplug one?](EN/09_IOT/02-HowMessagesHopThroughAThreadMesh.md)
   - 03 · [How does a Matter device join your home just by scanning its QR code?](EN/09_IOT/03-HowAMatterDeviceJoinsYourHome.md)
   - 04 · [How does a smart home sensor last for years on a coin cell while staying connected to the network?](EN/09_IOT/04-HowSmartHomeSensorsLastYearsOnABattery.md)
+  - 05 · [How does a smart home device update its firmware without ending up useless if something fails halfway?](EN/09_IOT/05-HowASmartHomeDeviceUpdatesWithoutBricking.md)
 
 ### 10 · Seguridad y Criptografía / Security and Cryptography
 

@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-26 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo actualiza su firmware un aparato de casa inteligente sin quedarse inservible si algo falla a mitad?» ([`docs/ES/09_IOT/05-ComoSeActualizaUnAparatoDeCasaSinQuedarseInservible.md`](docs/ES/09_IOT/05-ComoSeActualizaUnAparatoDeCasaSinQuedarseInservible.md)) · Article "How does a smart home device update its firmware without ending up useless if something fails halfway?" ([`docs/EN/09_IOT/05-HowASmartHomeDeviceUpdatesWithoutBricking.md`](docs/EN/09_IOT/05-HowASmartHomeDeviceUpdatesWithoutBricking.md)).
+
 ## 2026-12-25 · Revisión automática · Automated review
 
 ### Añadido · Added

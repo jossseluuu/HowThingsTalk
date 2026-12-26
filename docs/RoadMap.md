@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 55 artículos · *55 articles*
+**Publicados · Published:** 56 artículos · *56 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -32,11 +32,11 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 06 · Almacenamiento · Storage | `06_Almacenamiento` · `06_Storage` | 0 | 3 |
 | 07 · Audio y Periféricos · Audio and Peripherals | `07_AudioYPerifericos` · `07_AudioAndPeripherals` | 0 | 6 |
 | 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 5 |
-| 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 4 |
+| 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 5 |
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **55** |
+| **Total** | | **0** | **56** |
 
 ### 🔨 En curso · In progress
 
@@ -105,6 +105,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-23 | [¿Cómo encuentra el móvil la dirección IP de una web a partir de su nombre?](ES/04_TransferenciaDeDatos/05-ComoEncuentraElMovilLaIPDeUnaWeb.md) · [How does your phone find a website's IP address from its name?](EN/04_DataTransfer/05-HowYourPhoneFindsAWebsitesIPAddress.md) | 04 · Transferencia de Datos · Data Transfer |
 | 2026-12-24 | [¿Cómo sabe el móvil en qué planta de un edificio estás?](ES/05_Geolocalizacion/05-ComoSabeElMovilEnQuePlantaEstas.md) · [How does a phone know which floor of a building you are on?](EN/05_Positioning/05-HowAPhoneKnowsWhichFloorYouAreOn.md) | 05 · Geolocalización · Positioning |
 | 2026-12-25 | [¿Por qué la batería del móvil guarda menos carga a medida que envejece?](ES/08_EnergiaYBaterias/05-PorQueLaBateriaPierdeCapacidadConLosAnos.md) · [Why does a phone battery hold less charge as it ages?](EN/08_PowerAndBatteries/05-WhyABatteryHoldsLessChargeAsItAges.md) | 08 · Energía y Baterías · Power and Batteries |
+| 2026-12-26 | [¿Cómo actualiza su firmware un aparato de casa inteligente sin quedarse inservible si algo falla a mitad?](ES/09_IOT/05-ComoSeActualizaUnAparatoDeCasaSinQuedarseInservible.md) · [How does a smart home device update its firmware without ending up useless if something fails halfway?](EN/09_IOT/05-HowASmartHomeDeviceUpdatesWithoutBricking.md) | 09 · IoT y Smart Home · IoT and Smart Home |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 
