@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 56 artículos · *56 articles*
+**Publicados · Published:** 57 artículos · *57 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -34,9 +34,9 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 5 |
 | 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 5 |
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
-| 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 4 |
+| 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 5 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **56** |
+| **Total** | | **0** | **57** |
 
 ### 🔨 En curso · In progress
 
@@ -106,6 +106,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-24 | [¿Cómo sabe el móvil en qué planta de un edificio estás?](ES/05_Geolocalizacion/05-ComoSabeElMovilEnQuePlantaEstas.md) · [How does a phone know which floor of a building you are on?](EN/05_Positioning/05-HowAPhoneKnowsWhichFloorYouAreOn.md) | 05 · Geolocalización · Positioning |
 | 2026-12-25 | [¿Por qué la batería del móvil guarda menos carga a medida que envejece?](ES/08_EnergiaYBaterias/05-PorQueLaBateriaPierdeCapacidadConLosAnos.md) · [Why does a phone battery hold less charge as it ages?](EN/08_PowerAndBatteries/05-WhyABatteryHoldsLessChargeAsItAges.md) | 08 · Energía y Baterías · Power and Batteries |
 | 2026-12-26 | [¿Cómo actualiza su firmware un aparato de casa inteligente sin quedarse inservible si algo falla a mitad?](ES/09_IOT/05-ComoSeActualizaUnAparatoDeCasaSinQuedarseInservible.md) · [How does a smart home device update its firmware without ending up useless if something fails halfway?](EN/09_IOT/05-HowASmartHomeDeviceUpdatesWithoutBricking.md) | 09 · IoT y Smart Home · IoT and Smart Home |
+| 2026-12-27 | [¿Cómo encuentran los móviles de desconocidos tu objeto perdido sin que nadie más sepa dónde está?](ES/11_PrivacidadYHuella/05-ComoSeEncuentraUnObjetoPerdidoSinRevelarDondeEsta.md) · [How do strangers' phones find your lost item without anyone else learning where it is?](EN/11_PrivacyAndFootprint/05-HowFindingNetworksLocateLostItemsPrivately.md) | 11 · Privacidad y Huella · Privacy and Footprint |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 

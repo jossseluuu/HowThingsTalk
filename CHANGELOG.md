@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-27 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo encuentran los móviles de desconocidos tu objeto perdido sin que nadie más sepa dónde está?» ([`docs/ES/11_PrivacidadYHuella/05-ComoSeEncuentraUnObjetoPerdidoSinRevelarDondeEsta.md`](docs/ES/11_PrivacidadYHuella/05-ComoSeEncuentraUnObjetoPerdidoSinRevelarDondeEsta.md)) · Article "How do strangers' phones find your lost item without anyone else learning where it is?" ([`docs/EN/11_PrivacyAndFootprint/05-HowFindingNetworksLocateLostItemsPrivately.md`](docs/EN/11_PrivacyAndFootprint/05-HowFindingNetworksLocateLostItemsPrivately.md)).
+
 ## 2026-12-26 · Revisión automática · Automated review
 
 ### Añadido · Added

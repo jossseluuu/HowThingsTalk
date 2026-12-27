@@ -125,9 +125,9 @@ Las carpetas y los archivos usan PascalCase, sin espacios, tildes ni eñes, y ca
 | 08 · Energía y Baterías | 5 |
 | 09 · IoT y Smart Home | 5 |
 | 10 · Seguridad y Criptografía | 4 |
-| 11 · Privacidad y Huella | 4 |
+| 11 · Privacidad y Huella | 5 |
 | 99 · Referencia | 0 |
-| **Total** | **56** |
+| **Total** | **57** |
 
 ## ¿Cómo se escribe aquí?
 
@@ -286,9 +286,9 @@ Folders and files use PascalCase, with no spaces or accented characters, and eve
 | 08 · Power and Batteries | 5 |
 | 09 · IoT and Smart Home | 5 |
 | 10 · Security and Cryptography | 4 |
-| 11 · Privacy and Footprint | 4 |
+| 11 · Privacy and Footprint | 5 |
 | 99 · Reference | 0 |
-| **Total** | **56** |
+| **Total** | **57** |
 
 ### How we write
 

@@ -48,7 +48,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 08 · Energía y Baterías / Power and Batteries | 0 | 5 | Publicada / Published |
 | 09 · IoT y Smart Home / IoT and Smart Home | 0 | 5 | Publicada / Published |
 | 10 · Seguridad y Criptografía / Security and Cryptography | 0 | 4 | Publicada / Published |
-| 11 · Privacidad y Huella / Privacy and Footprint | 0 | 4 | Publicada / Published |
+| 11 · Privacidad y Huella / Privacy and Footprint | 0 | 5 | Publicada / Published |
 | 99 · Referencia / Reference | 0 | 0 | Sin artículos / No articles |
 
 ---
@@ -221,11 +221,13 @@ The library follows a progression from fundamentals to security and privacy impl
   - 02 · [¿Qué puede ver tu operador de internet de lo que haces aunque la web use HTTPS?](ES/11_PrivacidadYHuella/02-QueVeTuOperadorAunqueUsesHTTPS.md)
   - 03 · [¿Qué cuenta una foto del móvil, además de lo que se ve en ella?](ES/11_PrivacidadYHuella/03-QueCuentaUnaFotoAdemasDeLaImagen.md)
   - 04 · [¿Cómo puede una web reconocer tu navegador sin usar cookies?](ES/11_PrivacidadYHuella/04-ComoTeReconoceUnaWebSinCookies.md)
+  - 05 · [¿Cómo encuentran los móviles de desconocidos tu objeto perdido sin que nadie más sepa dónde está?](ES/11_PrivacidadYHuella/05-ComoSeEncuentraUnObjetoPerdidoSinRevelarDondeEsta.md)
 - [EN · `11_PrivacyAndFootprint`](EN/11_PrivacyAndFootprint/)
   - 01 · [Why does your phone use a different MAC address on each WiFi network?](EN/11_PrivacyAndFootprint/01-WhyPhonesRandomizeTheirMACAddress.md)
   - 02 · [What can your internet provider see of what you do, even when the site uses HTTPS?](EN/11_PrivacyAndFootprint/02-WhatYourISPSeesDespiteHTTPS.md)
   - 03 · [What does a phone photo tell about you, beyond what it shows?](EN/11_PrivacyAndFootprint/03-WhatAPhotoRevealsBeyondTheImage.md)
   - 04 · [How can a website recognize your browser without using cookies?](EN/11_PrivacyAndFootprint/04-HowWebsitesRecognizeYouWithoutCookies.md)
+  - 05 · [How do strangers' phones find your lost item without anyone else learning where it is?](EN/11_PrivacyAndFootprint/05-HowFindingNetworksLocateLostItemsPrivately.md)
 
 ### 99 · Referencia / Reference
 
