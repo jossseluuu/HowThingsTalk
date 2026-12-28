@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-28 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo consigue un cristal de cuarzo que el reloj y la radio de un aparato vayan al ritmo exacto?» ([`docs/ES/00_Fundamentos/07-ComoMarcaElRitmoUnCristalDeCuarzo.md`](docs/ES/00_Fundamentos/07-ComoMarcaElRitmoUnCristalDeCuarzo.md)) · Article "How does a quartz crystal keep a device's clock and radio running at the exact rate?" ([`docs/EN/00_Foundations/07-HowAQuartzCrystalKeepsDevicesOnTime.md`](docs/EN/00_Foundations/07-HowAQuartzCrystalKeepsDevicesOnTime.md)).
+
 ## 2026-12-27 · Revisión automática · Automated review
 
 ### Añadido · Added

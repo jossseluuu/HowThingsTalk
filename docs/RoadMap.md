@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 57 artículos · *57 articles*
+**Publicados · Published:** 58 artículos · *58 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -23,7 +23,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 
 | Sección · Section | Carpetas · Folders | En revisión · In review | Publicados · Published |
 |---|---|---|---|
-| 00 · Fundamentos · Foundations | `00_Fundamentos` · `00_Foundations` | 0 | 6 |
+| 00 · Fundamentos · Foundations | `00_Fundamentos` · `00_Foundations` | 0 | 7 |
 | 01 · Redes WiFi · WiFi Networks | `01_RedesWiFi` · `01_WiFiNetworks` | 0 | 5 |
 | 02 · Redes Móviles · Cellular Networks | `02_RedesMoviles` · `02_CellularNetworks` | 0 | 6 |
 | 03 · Corto Alcance · Short-Range Radio | `03_CortoAlcance` · `03_ShortRangeRadio` | 0 | 2 |
@@ -36,7 +36,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 5 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **57** |
+| **Total** | | **0** | **58** |
 
 ### 🔨 En curso · In progress
 
@@ -107,6 +107,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-25 | [¿Por qué la batería del móvil guarda menos carga a medida que envejece?](ES/08_EnergiaYBaterias/05-PorQueLaBateriaPierdeCapacidadConLosAnos.md) · [Why does a phone battery hold less charge as it ages?](EN/08_PowerAndBatteries/05-WhyABatteryHoldsLessChargeAsItAges.md) | 08 · Energía y Baterías · Power and Batteries |
 | 2026-12-26 | [¿Cómo actualiza su firmware un aparato de casa inteligente sin quedarse inservible si algo falla a mitad?](ES/09_IOT/05-ComoSeActualizaUnAparatoDeCasaSinQuedarseInservible.md) · [How does a smart home device update its firmware without ending up useless if something fails halfway?](EN/09_IOT/05-HowASmartHomeDeviceUpdatesWithoutBricking.md) | 09 · IoT y Smart Home · IoT and Smart Home |
 | 2026-12-27 | [¿Cómo encuentran los móviles de desconocidos tu objeto perdido sin que nadie más sepa dónde está?](ES/11_PrivacidadYHuella/05-ComoSeEncuentraUnObjetoPerdidoSinRevelarDondeEsta.md) · [How do strangers' phones find your lost item without anyone else learning where it is?](EN/11_PrivacyAndFootprint/05-HowFindingNetworksLocateLostItemsPrivately.md) | 11 · Privacidad y Huella · Privacy and Footprint |
+| 2026-12-28 | [¿Cómo consigue un cristal de cuarzo que el reloj y la radio de un aparato vayan al ritmo exacto?](ES/00_Fundamentos/07-ComoMarcaElRitmoUnCristalDeCuarzo.md) · [How does a quartz crystal keep a device's clock and radio running at the exact rate?](EN/00_Foundations/07-HowAQuartzCrystalKeepsDevicesOnTime.md) | 00 · Fundamentos · Foundations |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 
