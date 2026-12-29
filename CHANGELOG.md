@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-29 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo convierte el móvil la tensión de su batería en la que necesita cada chip?» ([`docs/ES/08_EnergiaYBaterias/06-ComoConvierteElMovilLaTensionDeSuBateria.md`](docs/ES/08_EnergiaYBaterias/06-ComoConvierteElMovilLaTensionDeSuBateria.md)) · Article "How does a phone turn its battery voltage into the voltage each chip needs?" ([`docs/EN/08_PowerAndBatteries/06-HowAPhoneConvertsItsBatteryVoltage.md`](docs/EN/08_PowerAndBatteries/06-HowAPhoneConvertsItsBatteryVoltage.md)).
+
 ## 2026-12-28 · Revisión automática · Automated review
 
 ### Añadido · Added

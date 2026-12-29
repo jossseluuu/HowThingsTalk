@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 58 artículos · *58 articles*
+**Publicados · Published:** 59 artículos · *59 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -31,12 +31,12 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 05 · Geolocalización · Positioning | `05_Geolocalizacion` · `05_Positioning` | 0 | 5 |
 | 06 · Almacenamiento · Storage | `06_Almacenamiento` · `06_Storage` | 0 | 3 |
 | 07 · Audio y Periféricos · Audio and Peripherals | `07_AudioYPerifericos` · `07_AudioAndPeripherals` | 0 | 6 |
-| 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 5 |
+| 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 6 |
 | 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 5 |
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 5 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **58** |
+| **Total** | | **0** | **59** |
 
 ### 🔨 En curso · In progress
 
@@ -108,6 +108,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-26 | [¿Cómo actualiza su firmware un aparato de casa inteligente sin quedarse inservible si algo falla a mitad?](ES/09_IOT/05-ComoSeActualizaUnAparatoDeCasaSinQuedarseInservible.md) · [How does a smart home device update its firmware without ending up useless if something fails halfway?](EN/09_IOT/05-HowASmartHomeDeviceUpdatesWithoutBricking.md) | 09 · IoT y Smart Home · IoT and Smart Home |
 | 2026-12-27 | [¿Cómo encuentran los móviles de desconocidos tu objeto perdido sin que nadie más sepa dónde está?](ES/11_PrivacidadYHuella/05-ComoSeEncuentraUnObjetoPerdidoSinRevelarDondeEsta.md) · [How do strangers' phones find your lost item without anyone else learning where it is?](EN/11_PrivacyAndFootprint/05-HowFindingNetworksLocateLostItemsPrivately.md) | 11 · Privacidad y Huella · Privacy and Footprint |
 | 2026-12-28 | [¿Cómo consigue un cristal de cuarzo que el reloj y la radio de un aparato vayan al ritmo exacto?](ES/00_Fundamentos/07-ComoMarcaElRitmoUnCristalDeCuarzo.md) · [How does a quartz crystal keep a device's clock and radio running at the exact rate?](EN/00_Foundations/07-HowAQuartzCrystalKeepsDevicesOnTime.md) | 00 · Fundamentos · Foundations |
+| 2026-12-29 | [¿Cómo convierte el móvil la tensión de su batería en la que necesita cada chip?](ES/08_EnergiaYBaterias/06-ComoConvierteElMovilLaTensionDeSuBateria.md) · [How does a phone turn its battery voltage into the voltage each chip needs?](EN/08_PowerAndBatteries/06-HowAPhoneConvertsItsBatteryVoltage.md) | 08 · Energía y Baterías · Power and Batteries |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 
