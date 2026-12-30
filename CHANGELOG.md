@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-30 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo mide el móvil por UWB la distancia a otro aparato con precisión de centímetros?» ([`docs/ES/05_Geolocalizacion/06-ComoMideElMovilLaDistanciaConUWB.md`](docs/ES/05_Geolocalizacion/06-ComoMideElMovilLaDistanciaConUWB.md)) · Article "How does a phone measure the distance to another device to within centimetres using UWB?" ([`docs/EN/05_Positioning/06-HowAPhoneMeasuresDistanceWithUWB.md`](docs/EN/05_Positioning/06-HowAPhoneMeasuresDistanceWithUWB.md)).
+
 ## 2026-12-29 · Revisión automática · Automated review
 
 ### Añadido · Added
