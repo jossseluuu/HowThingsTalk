@@ -13,7 +13,7 @@
 <sub>Tablas compartidas por las dos versiones. Son fechas, rutas y números: se leen igual en cualquier idioma y se actualizan en un solo sitio.<br>
 <i>Shared by both language versions. Dates, paths and numbers read the same either way, and are updated in exactly one place.</i></sub>
 
-**Publicados · Published:** 60 artículos · *60 articles*
+**Publicados · Published:** 61 artículos · *61 articles*
 
 La biblioteca contiene once artículos publicados. Las trece secciones tienen su estructura en `docs/ES/` y `docs/EN/`. Cada artículo se publica en las dos lenguas, con el mismo número de orden en ambas carpetas.
 
@@ -31,12 +31,12 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 05 · Geolocalización · Positioning | `05_Geolocalizacion` · `05_Positioning` | 0 | 6 |
 | 06 · Almacenamiento · Storage | `06_Almacenamiento` · `06_Storage` | 0 | 3 |
 | 07 · Audio y Periféricos · Audio and Peripherals | `07_AudioYPerifericos` · `07_AudioAndPeripherals` | 0 | 6 |
-| 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 6 |
+| 08 · Energía y Baterías · Power and Batteries | `08_EnergiaYBaterias` · `08_PowerAndBatteries` | 0 | 7 |
 | 09 · IoT y Smart Home · IoT and Smart Home | `09_IOT` · `09_IOT` | 0 | 5 |
 | 10 · Seguridad y Criptografía · Security and Cryptography | `10_SeguridadYCriptografia` · `10_SecurityAndCryptography` | 0 | 4 |
 | 11 · Privacidad y Huella · Privacy and Footprint | `11_PrivacidadYHuella` · `11_PrivacyAndFootprint` | 0 | 5 |
 | 99 · Referencia · Reference | `99_Referencia` · `99_Reference` | 0 | 0 |
-| **Total** | | **0** | **60** |
+| **Total** | | **0** | **61** |
 
 ### 🔨 En curso · In progress
 
@@ -110,6 +110,7 @@ La biblioteca contiene once artículos publicados. Las trece secciones tienen su
 | 2026-12-28 | [¿Cómo consigue un cristal de cuarzo que el reloj y la radio de un aparato vayan al ritmo exacto?](ES/00_Fundamentos/07-ComoMarcaElRitmoUnCristalDeCuarzo.md) · [How does a quartz crystal keep a device's clock and radio running at the exact rate?](EN/00_Foundations/07-HowAQuartzCrystalKeepsDevicesOnTime.md) | 00 · Fundamentos · Foundations |
 | 2026-12-29 | [¿Cómo convierte el móvil la tensión de su batería en la que necesita cada chip?](ES/08_EnergiaYBaterias/06-ComoConvierteElMovilLaTensionDeSuBateria.md) · [How does a phone turn its battery voltage into the voltage each chip needs?](EN/08_PowerAndBatteries/06-HowAPhoneConvertsItsBatteryVoltage.md) | 08 · Energía y Baterías · Power and Batteries |
 | 2026-12-30 | [¿Cómo mide el móvil por UWB la distancia a otro aparato con precisión de centímetros?](ES/05_Geolocalizacion/06-ComoMideElMovilLaDistanciaConUWB.md) · [How does a phone measure the distance to another device to within centimetres using UWB?](EN/05_Positioning/06-HowAPhoneMeasuresDistanceWithUWB.md) | 05 · Geolocalización · Positioning |
+| 2026-12-31 | [¿Por qué el móvil se queda sin batería de golpe con el frío y la recupera al calentarse?](ES/08_EnergiaYBaterias/07-PorQueLaBateriaSeDesplomaConElFrio.md) · [Why does a phone battery suddenly run out in the cold and come back when it warms up?](EN/08_PowerAndBatteries/07-WhyPhoneBatteriesCollapseInTheCold.md) | 08 · Energía y Baterías · Power and Batteries |
 
 <sub>Esta tabla es la que hace visible que el proyecto avanza. No la borres nunca. · <i>This table is what shows the project is moving. Never delete it.</i></sub>
 

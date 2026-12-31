@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2026-12-31 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Por qué el móvil se queda sin batería de golpe con el frío y la recupera al calentarse?» ([`docs/ES/08_EnergiaYBaterias/07-PorQueLaBateriaSeDesplomaConElFrio.md`](docs/ES/08_EnergiaYBaterias/07-PorQueLaBateriaSeDesplomaConElFrio.md)) · Article "Why does a phone battery suddenly run out in the cold and come back when it warms up?" ([`docs/EN/08_PowerAndBatteries/07-WhyPhoneBatteriesCollapseInTheCold.md`](docs/EN/08_PowerAndBatteries/07-WhyPhoneBatteriesCollapseInTheCold.md)).
+
 ## 2026-12-30 · Revisión automática · Automated review
 
 ### Añadido · Added
