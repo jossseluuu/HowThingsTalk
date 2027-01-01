@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2027-01-01 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Cómo sabe un ratón óptico cuánto y hacia dónde lo has movido?» ([`docs/ES/07_AudioYPerifericos/07-ComoSabeElRatonOpticoCuantoLoHasMovido.md`](docs/ES/07_AudioYPerifericos/07-ComoSabeElRatonOpticoCuantoLoHasMovido.md)) · Article "How does an optical mouse know how far and which way you moved it?" ([`docs/EN/07_AudioAndPeripherals/07-HowAnOpticalMouseTracksMovement.md`](docs/EN/07_AudioAndPeripherals/07-HowAnOpticalMouseTracksMovement.md)).
+
 ## 2026-12-31 · Revisión automática · Automated review
 
 ### Añadido · Added

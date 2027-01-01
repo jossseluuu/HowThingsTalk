@@ -44,7 +44,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 04 · Transferencia de Datos / Data Transfer | 0 | 5 | Publicada / Published |
 | 05 · Geolocalización / Positioning | 0 | 6 | Publicada / Published |
 | 06 · Almacenamiento / Storage | 0 | 3 | Publicada / Published |
-| 07 · Audio y Periféricos / Audio and Peripherals | 0 | 6 | Publicada / Published |
+| 07 · Audio y Periféricos / Audio and Peripherals | 0 | 7 | Publicada / Published |
 | 08 · Energía y Baterías / Power and Batteries | 0 | 7 | Publicada / Published |
 | 09 · IoT y Smart Home / IoT and Smart Home | 0 | 5 | Publicada / Published |
 | 10 · Seguridad y Criptografía / Security and Cryptography | 0 | 4 | Publicada / Published |
@@ -167,6 +167,7 @@ The library follows a progression from fundamentals to security and privacy impl
   - 04 · [¿Cómo sabe la pantalla táctil del móvil en qué punto la estás tocando?](ES/07_AudioYPerifericos/04-ComoSabeLaPantallaDondeLaTocas.md)
   - 05 · [¿Cómo consigue el móvil dar toques de vibración tan cortos y precisos?](ES/07_AudioYPerifericos/05-ComoVibraElMovilConToquesPrecisos.md)
   - 06 · [¿Cómo sabe el móvil hacia qué lado lo has girado para rotar la pantalla?](ES/07_AudioYPerifericos/06-ComoSabeElMovilCuandoGirarLaPantalla.md)
+  - 07 · [¿Cómo sabe un ratón óptico cuánto y hacia dónde lo has movido?](ES/07_AudioYPerifericos/07-ComoSabeElRatonOpticoCuantoLoHasMovido.md)
 - [EN · `07_AudioAndPeripherals`](EN/07_AudioAndPeripherals/)
   - 01 · [How can headphones remove noise by playing more sound?](EN/07_AudioAndPeripherals/01-HowHeadphonesCancelNoise.md)
   - 02 · [How does a phone microphone turn sound into numbers?](EN/07_AudioAndPeripherals/02-HowAPhoneMicrophoneTurnsSoundIntoNumbers.md)
@@ -174,6 +175,7 @@ The library follows a progression from fundamentals to security and privacy impl
   - 04 · [How does a phone's touchscreen know exactly where you are touching it?](EN/07_AudioAndPeripherals/04-HowATouchscreenKnowsWhereYouTouch.md)
   - 05 · [How does a phone produce such short, precise vibration taps?](EN/07_AudioAndPeripherals/05-HowAPhoneVibratesInPreciseTaps.md)
   - 06 · [How does a phone know which way you have turned it, so it can rotate the screen?](EN/07_AudioAndPeripherals/06-HowAPhoneKnowsWhenToRotateTheScreen.md)
+  - 07 · [How does an optical mouse know how far and which way you moved it?](EN/07_AudioAndPeripherals/07-HowAnOpticalMouseTracksMovement.md)
 
 ### 08 · Energía y Baterías / Power and Batteries
 
