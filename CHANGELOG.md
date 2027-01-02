@@ -8,6 +8,12 @@ Formato basado en / Format based on [Keep a Changelog](https://keepachangelog.co
 
 ---
 
+## 2027-01-02 · Revisión automática · Automated review
+
+### Añadido · Added
+
+- Artículo «¿Qué protege a la batería del móvil si el cargador falla o hay un cortocircuito?» ([`docs/ES/08_EnergiaYBaterias/08-QueProtegeLaBateriaSiFallaElCargador.md`](docs/ES/08_EnergiaYBaterias/08-QueProtegeLaBateriaSiFallaElCargador.md)) · Article "What protects a phone battery if the charger fails or there is a short circuit?" ([`docs/EN/08_PowerAndBatteries/08-WhatProtectsABatteryIfTheChargerFails.md`](docs/EN/08_PowerAndBatteries/08-WhatProtectsABatteryIfTheChargerFails.md)).
+
 ## 2027-01-01 · Revisión automática · Automated review
 
 ### Añadido · Added

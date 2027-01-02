@@ -45,7 +45,7 @@ The library follows a progression from fundamentals to security and privacy impl
 | 05 · Geolocalización / Positioning | 0 | 6 | Publicada / Published |
 | 06 · Almacenamiento / Storage | 0 | 3 | Publicada / Published |
 | 07 · Audio y Periféricos / Audio and Peripherals | 0 | 7 | Publicada / Published |
-| 08 · Energía y Baterías / Power and Batteries | 0 | 7 | Publicada / Published |
+| 08 · Energía y Baterías / Power and Batteries | 0 | 8 | Publicada / Published |
 | 09 · IoT y Smart Home / IoT and Smart Home | 0 | 5 | Publicada / Published |
 | 10 · Seguridad y Criptografía / Security and Cryptography | 0 | 4 | Publicada / Published |
 | 11 · Privacidad y Huella / Privacy and Footprint | 0 | 5 | Publicada / Published |
@@ -187,6 +187,7 @@ The library follows a progression from fundamentals to security and privacy impl
   - 05 · [¿Por qué la batería del móvil guarda menos carga a medida que envejece?](ES/08_EnergiaYBaterias/05-PorQueLaBateriaPierdeCapacidadConLosAnos.md)
   - 06 · [¿Cómo convierte el móvil la tensión de su batería en la que necesita cada chip?](ES/08_EnergiaYBaterias/06-ComoConvierteElMovilLaTensionDeSuBateria.md)
   - 07 · [¿Por qué el móvil se queda sin batería de golpe con el frío y la recupera al calentarse?](ES/08_EnergiaYBaterias/07-PorQueLaBateriaSeDesplomaConElFrio.md)
+  - 08 · [¿Qué protege a la batería del móvil si el cargador falla o hay un cortocircuito?](ES/08_EnergiaYBaterias/08-QueProtegeLaBateriaSiFallaElCargador.md)
 - [EN · `08_PowerAndBatteries`](EN/08_PowerAndBatteries/)
   - 01 · [How does your phone know what percentage of battery it has left?](EN/08_PowerAndBatteries/01-HowYourPhoneKnowsItsBatteryPercentage.md)
   - 02 · [Why does a phone's fast charging slow down as it nears 100%?](EN/08_PowerAndBatteries/02-WhyFastChargingSlowsDownNearFull.md)
@@ -195,6 +196,7 @@ The library follows a progression from fundamentals to security and privacy impl
   - 05 · [Why does a phone battery hold less charge as it ages?](EN/08_PowerAndBatteries/05-WhyABatteryHoldsLessChargeAsItAges.md)
   - 06 · [How does a phone turn its battery voltage into the voltage each chip needs?](EN/08_PowerAndBatteries/06-HowAPhoneConvertsItsBatteryVoltage.md)
   - 07 · [Why does a phone battery suddenly run out in the cold and come back when it warms up?](EN/08_PowerAndBatteries/07-WhyPhoneBatteriesCollapseInTheCold.md)
+  - 08 · [What protects a phone battery if the charger fails or there is a short circuit?](EN/08_PowerAndBatteries/08-WhatProtectsABatteryIfTheChargerFails.md)
 
 ### 09 · IoT y Smart Home / IoT and Smart Home
 
